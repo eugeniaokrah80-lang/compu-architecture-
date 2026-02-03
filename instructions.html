@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instruction Set Architecture | Computer Architecture</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1>Instruction Set Architecture</h1>
+            <p class="subtitle">Understanding Processor Instructions</p>
+            
+            <!-- Navigation -->
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="generations.html">Generations</a></li>
+                    <li><a href="types.html">Architecture Types</a></li>
+                    <li><a href="instructions.html" class="active">Instruction Set</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Image -->
+    <div class="hero-image">
+        <img src="images/instruction-set-hero.jpg" alt="Computer instruction set visualization">
+    </div>
+
+    <!-- Main Content -->
+    <main class="container">
+        <section class="instruction-set">
+            <article class="card">
+                <h2>What is an Instruction Set?</h2>
+                <img src="images/isa-diagram.jpg" alt="Instruction Set Architecture diagram" class="float-right">
+                <p>An Instruction Set Architecture (ISA) is the part of the computer architecture related to programming, including the native data types, instructions, registers, addressing modes, memory architecture, and more.</p>
+                
+                <h3>Types of Instructions</h3>
+                <div class="image-gallery">
+                    <div class="card">
+                        <img src="images/arithmetic-instructions.jpg" alt="Arithmetic instructions">
+                        <h4>Arithmetic Instructions</h4>
+                        <p>Perform mathematical operations like ADD, SUB, MUL, DIV.</p>
+                    </div>
+                    <div class="card">
+                        <img src="images/logical-instructions.jpg" alt="Logical instructions">
+                        <h4>Logical Instructions</h4>
+                        <p>Perform logical operations like AND, OR, NOT, XOR.</p>
+                    </div>
+                    <div class="card">
+                        <img src="images/data-transfer.jpg" alt="Data transfer instructions">
+                        <h4>Data Transfer</h4>
+                        <p>Move data between memory and registers.</p>
+                    </div>
+                </div>
+
+                <h3>Instruction Formats</h3>
+                <p>Different architectures use different instruction formats. The main types are:</p>
+                <ul>
+                    <li><strong>R-format:</strong> Register operands</li>
+                    <li><strong>I-format:</strong> Immediate values</li>
+                    <li><strong>J-format:</strong> Jump instructions</li>
+                </ul>
+            </article>
+
+            <article class="card">
+                <h2>Pipelining</h2>
+                <img src="images/pipeline.jpg" alt="Instruction pipeline" class="float-left">
+                <p>Pipelining is a technique where multiple instructions are overlapped in execution. The computer pipeline is divided in stages, and each stage completes a part of an instruction in parallel.</p>
+                
+                <h3>Pipeline Stages</h3>
+                <ol>
+                    <li>Fetch</li>
+                    <li>Decode</li>
+                    <li>Execute</li>
+                    <li>Memory Access</li>
+                    <li>Write Back</li>
+                </ol>
+            </article>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Computer Architecture Guide. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
